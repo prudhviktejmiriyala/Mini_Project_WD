@@ -2,8 +2,8 @@
 
 | Field | Information |
 |---|---|
-| Student Name | Mahesh |
-| Roll Number | 26000279 |
+| Student Name | PRUDHVIK TEJ |
+| Roll Number | 26000262 |
 | Branch | CSE - Core |
 | Section | 19 |
 | Project Name | WEB_DEVELOPMENT_BASE |
